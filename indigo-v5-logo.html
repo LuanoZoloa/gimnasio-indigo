@@ -1,0 +1,1061 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Gimnasio Índigo — Necochea | Entrenamiento con acompañamiento real</title>
+<meta name="description" content="Gimnasio Índigo en Necochea. Sala de máquinas, funcional, boxeo, danzas, gimnasia artística y acrobacias aéreas. Principal Alianza SportClub. Calle 62 N° 3346.">
+<meta property="og:title" content="Gimnasio Índigo — Necochea">
+<meta property="og:description" content="Entrenamiento + clases, con acompañamiento real. Calle 62 N° 3346, Necochea.">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,300&display=swap" rel="stylesheet">
+
+<style>
+/* ─────────────────────────────────────
+   RESET
+───────────────────────────────────── */
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+/* ─────────────────────────────────────
+   TOKENS — Apple dark palette
+───────────────────────────────────── */
+:root {
+  --bg:       #0B0D10;        /* fondo base */
+  --s1:       #111418;        /* surface 1 */
+  --s2:       #161A20;        /* surface 2 */
+  --ln:       rgba(255,255,255,0.07);  /* línea base */
+  --ln2:      rgba(255,255,255,0.12);  /* línea énfasis */
+  --t1:       #F5F7FA;        /* texto primario */
+  --t2:       #A8B0BC;        /* texto secundario */
+  --t3:       #4E5764;        /* texto muted */
+  --ind:      #3D52D5;        /* índigo CTA */
+  --ind-h:    #5468EE;        /* índigo hover */
+  --ind-dim:  rgba(61,82,213,0.08);
+  --ind-bd:   rgba(61,82,213,0.20);
+  --r:        14px;           /* radio card */
+  --pill:     999px;
+  --max:      1080px;
+  --pad:      24px;
+}
+
+html { scroll-behavior: smooth; }
+body {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  background: var(--bg); color: var(--t1);
+  font-size: 15px; line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+}
+
+/* ─────────────────────────────────────
+   LAYOUT
+───────────────────────────────────── */
+.w { max-width: var(--max); margin: 0 auto; padding: 0 var(--pad); }
+section { padding: 100px 0; }
+
+/* ─────────────────────────────────────
+   MICRO LABEL
+───────────────────────────────────── */
+.eyebrow {
+  font-size: 11px; font-weight: 600; letter-spacing: .12em;
+  text-transform: uppercase; color: var(--ind);
+  display: block; margin-bottom: 16px;
+}
+
+/* ─────────────────────────────────────
+   HEADINGS
+───────────────────────────────────── */
+h1 {
+  font-size: clamp(3.8rem, 12vw, 8.4rem);
+  font-weight: 800; line-height: .88;
+  letter-spacing: -.045em;
+}
+h2 {
+  font-size: clamp(2rem, 5vw, 3rem);
+  font-weight: 700; line-height: .95;
+  letter-spacing: -.03em;
+}
+h3 { font-size: .95rem; font-weight: 600; line-height: 1.3; }
+
+/* ─────────────────────────────────────
+   BUTTONS — Apple pill style
+───────────────────────────────────── */
+.btn {
+  display: inline-flex; align-items: center; gap: 7px;
+  font-family: inherit; font-weight: 600; font-size: .875rem;
+  padding: 0 24px; height: 48px; border-radius: var(--pill);
+  border: none; cursor: pointer; text-decoration: none;
+  white-space: nowrap; line-height: 1;
+  transition: background .18s, opacity .18s, transform .18s;
+}
+.btn-p  { background: var(--ind); color: #fff; }
+.btn-p:hover { background: var(--ind-h); transform: translateY(-1px); }
+.btn-o  { background: transparent; color: var(--t1); border: .5px solid var(--ln2); }
+.btn-o:hover { border-color: var(--ind-bd); }
+.btn-sm { height: 40px; font-size: .8rem; padding: 0 18px; }
+
+/* ─────────────────────────────────────
+   NAVBAR
+───────────────────────────────────── */
+#nav {
+  position: sticky; top: 0; z-index: 200; height: 60px;
+  background: rgba(11,13,16,.9);
+  backdrop-filter: blur(20px); -webkit-backdrop-filter: blur(20px);
+  border-bottom: .5px solid var(--ln);
+}
+.nav-row {
+  display: flex; align-items: center;
+  justify-content: space-between; height: 60px; gap: 12px;
+}
+.logo {
+  display: flex; align-items: center; gap: 0;
+  text-decoration: none; flex-shrink: 0;
+}
+.logo-mark { display: block; }
+.logo-name {
+  font-size: 1rem; font-weight: 800; letter-spacing: -.025em;
+  color: var(--t1); line-height: 1;
+}
+.logo-name em { color: var(--ind); font-style: normal; }
+
+.nav-links { display: flex; list-style: none; }
+.nav-links a {
+  color: var(--t3); text-decoration: none; font-size: .82rem;
+  font-weight: 500; padding: 6px 12px; border-radius: 6px;
+  transition: color .14s, background .14s;
+}
+.nav-links a:hover { color: var(--t1); background: rgba(255,255,255,0.04); }
+
+.nav-wa {
+  display: flex; align-items: center; gap: 6px; flex-shrink: 0;
+  color: var(--t1); text-decoration: none;
+  font-size: .78rem; font-weight: 600;
+  padding: 0 16px; height: 36px; border-radius: var(--pill);
+  border: .5px solid var(--ln2);
+  transition: border-color .18s, background .18s;
+}
+.nav-wa:hover { border-color: var(--ind-bd); background: var(--ind-dim); }
+
+.hbg {
+  display: none; flex-direction: column; gap: 5px;
+  background: none; border: none; color: var(--t1);
+  cursor: pointer; padding: 8px;
+}
+.hbg span {
+  display: block; width: 20px; height: 1.5px;
+  background: currentColor; border-radius: 1px; transition: all .25s;
+}
+
+.drw {
+  display: none; position: fixed; top: 60px; left: 0; right: 0;
+  background: var(--s1); border-bottom: .5px solid var(--ln);
+  padding: 8px var(--pad) 24px; z-index: 199;
+}
+.drw.on { display: block; }
+.drw a {
+  display: block; color: var(--t2); text-decoration: none;
+  font-weight: 400; padding: 14px 0;
+  border-bottom: .5px solid var(--ln); transition: color .14s;
+}
+.drw a:hover { color: var(--t1); }
+.drw-footer { margin-top: 16px; }
+
+/* ─────────────────────────────────────
+   HERO — Apple big type layout
+───────────────────────────────────── */
+#hero {
+  min-height: 94vh;
+  display: flex; align-items: center;
+  padding: 80px 0 80px; position: relative; overflow: hidden;
+}
+
+/* ambient indigo glow */
+#hero::before {
+  content: '';
+  position: absolute; top: -100px; right: -80px;
+  width: 560px; height: 560px; border-radius: 50%;
+  background: radial-gradient(circle, rgba(61,82,213,.07) 0%, transparent 65%);
+  pointer-events: none;
+}
+
+.hero-eyebrow {
+  display: flex; align-items: center; gap: 8px;
+  font-size: 11px; font-weight: 600;
+  letter-spacing: .12em; text-transform: uppercase;
+  color: var(--t3); margin-bottom: 24px;
+}
+.hero-eyebrow .dot {
+  width: 5px; height: 5px; border-radius: 50%;
+  background: var(--ind); flex-shrink: 0;
+}
+
+/* H1: dos líneas, segunda en outline */
+.h1-fill    { display: block; color: var(--t1); }
+.h1-stroke  {
+  display: block; color: transparent;
+  -webkit-text-stroke: 1.5px rgba(245,247,250,.15);
+}
+
+.hero-body {
+  margin-top: 40px;
+  display: grid; grid-template-columns: 1fr;
+  gap: 32px;
+}
+
+.hero-text p {
+  font-size: clamp(1rem, 2.2vw, 1.15rem);
+  font-weight: 300; color: var(--t2); line-height: 1.75;
+  max-width: 420px;
+}
+.hero-text p strong { color: var(--t1); font-weight: 500; }
+
+.hero-quote {
+  font-size: .875rem; font-style: italic; font-weight: 300;
+  color: var(--t3); line-height: 1.65;
+  padding-left: 12px; border-left: 1.5px solid var(--ind);
+  margin-top: 16px; max-width: 380px;
+}
+
+.hero-actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 28px; }
+
+.hero-chips { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 16px; }
+.chip {
+  font-size: 11px; font-weight: 600; letter-spacing: .07em;
+  text-transform: uppercase; color: var(--t3);
+  border: .5px solid var(--ln); border-radius: var(--pill);
+  padding: 5px 13px;
+  transition: border-color .18s, color .18s;
+}
+.chip:hover { border-color: var(--ind-bd); color: var(--ind-h); }
+
+/* Stats — solo datos con sentido */
+.hero-stats {
+  display: flex; margin-top: 64px;
+  border-top: .5px solid var(--ln);
+}
+.hs {
+  flex: 1; padding: 20px 0; text-align: center;
+  border-right: .5px solid var(--ln);
+}
+.hs:last-child { border-right: none; }
+.hs-val {
+  font-size: 1.6rem; font-weight: 800;
+  letter-spacing: -.04em; color: var(--t1); line-height: 1;
+}
+.hs-lbl {
+  font-size: 10px; font-weight: 600; text-transform: uppercase;
+  letter-spacing: .1em; color: var(--t3); margin-top: 5px;
+}
+
+/* ─────────────────────────────────────
+   ACTIVIDADES — Apple product list
+───────────────────────────────────── */
+#actividades {}
+
+.sec-intro {
+  display: grid; grid-template-columns: 1fr;
+  gap: 12px; margin-bottom: 56px;
+}
+.sec-intro p {
+  color: var(--t2); font-size: .9rem; font-weight: 300;
+  line-height: 1.7; max-width: 420px;
+}
+
+.act-list { display: flex; flex-direction: column; }
+.act-item {
+  display: grid;
+  grid-template-columns: 36px 1fr auto;
+  align-items: center; gap: 20px;
+  padding: 22px 0;
+  border-bottom: .5px solid var(--ln);
+  transition: background .15s;
+}
+.act-item:first-child { border-top: .5px solid var(--ln); }
+.act-item:hover { background: rgba(255,255,255,.018); }
+.act-item:hover .act-cta { opacity: 1; transform: translateX(0); }
+
+.act-num {
+  font-size: 11px; font-weight: 700; letter-spacing: .08em;
+  color: var(--t3); flex-shrink: 0;
+}
+.act-info h3 { font-size: .95rem; font-weight: 600; margin-bottom: 3px; }
+.act-info p { font-size: .8rem; color: var(--t2); font-weight: 300; line-height: 1.5; }
+.act-cta {
+  display: flex; align-items: center; gap: 5px;
+  color: var(--ind-h); font-size: .78rem; font-weight: 600;
+  text-decoration: none; white-space: nowrap; flex-shrink: 0;
+  opacity: 0; transform: translateX(-6px);
+  transition: opacity .18s, transform .18s;
+}
+
+/* ─────────────────────────────────────
+   HORARIOS — tabla limpia con horas exactas
+───────────────────────────────────── */
+#horarios { background: var(--s1); }
+
+.hor-layout {
+  display: grid; grid-template-columns: 1fr;
+  gap: 52px; align-items: start;
+}
+
+.hor-table {
+  width: 100%; border-collapse: collapse;
+  margin-top: 28px;
+}
+.hor-table tr { border-bottom: .5px solid var(--ln); }
+.hor-table tr:last-child { border-bottom: none; }
+.hor-table td { padding: 15px 0; vertical-align: top; }
+.th-dia { font-size: .875rem; font-weight: 500; color: var(--t1); width: 36%; }
+.th-hrs {
+  font-size: .8rem; color: var(--t2); font-weight: 300;
+  line-height: 1.7;
+}
+.th-hrs span { display: block; }
+.th-tag {
+  text-align: right; font-size: 11px; font-weight: 700;
+  letter-spacing: .08em; text-transform: uppercase;
+  color: var(--ind); padding-top: 2px;
+}
+.th-tag.off { color: var(--t3); }
+
+.hor-note {
+  margin-top: 20px; padding: 14px 16px;
+  background: var(--ind-dim); border: .5px solid var(--ind-bd);
+  border-radius: var(--r);
+  font-size: .8rem; color: var(--t2); font-style: italic; line-height: 1.65;
+}
+
+.hor-aside {
+  display: flex; flex-direction: column;
+  align-items: flex-start; gap: 14px;
+}
+.hor-aside h3 { font-size: 1.1rem; font-weight: 700; line-height: 1.35; margin-top: 6px; }
+.hor-aside p { font-size: .875rem; color: var(--t2); font-weight: 300; line-height: 1.7; }
+
+/* ─────────────────────────────────────
+   CÓMO EMPEZAR — pasos apilados verticalmente
+───────────────────────────────────── */
+#empezar {}
+
+/* Apple-style stacked steps: número grande a la izquierda, contenido a la derecha */
+.steps-stack {
+  display: flex; flex-direction: column; margin-top: 8px;
+}
+.step-item {
+  display: grid; grid-template-columns: 64px 1fr;
+  padding: 32px 0;
+  border-bottom: .5px solid var(--ln);
+  transition: background .15s;
+}
+.step-item:first-child { border-top: .5px solid var(--ln); }
+.step-item:hover .s-num { -webkit-text-stroke: 1px var(--ind); }
+
+.s-num {
+  font-size: 3rem; font-weight: 800;
+  letter-spacing: -.05em; line-height: 1;
+  color: transparent;
+  -webkit-text-stroke: 1px rgba(245,247,250,.12);
+  transition: -webkit-text-stroke .2s;
+  padding-top: 2px; align-self: flex-start;
+}
+.s-body { padding-top: 4px; }
+.s-body h3 { font-size: 1rem; font-weight: 700; margin-bottom: 8px; }
+.s-body p { font-size: .875rem; color: var(--t2); font-weight: 300; line-height: 1.7; }
+.s-body small {
+  display: block; font-size: .75rem; color: var(--t3);
+  font-style: italic; margin-top: 6px;
+}
+
+.empezar-footer {
+  display: flex; flex-wrap: wrap; align-items: center;
+  gap: 20px; margin-top: 40px;
+}
+.empezar-note {
+  font-size: .875rem; color: var(--t3);
+  font-style: italic; font-weight: 300;
+}
+
+/* ─────────────────────────────────────
+   UBICACIÓN — mapa completo + data
+───────────────────────────────────── */
+#ubicacion { background: var(--s1); }
+
+/* mapa full-width primero, luego info */
+.ubi-map {
+  width: 100%;
+  height: 320px;
+  border-radius: var(--r);
+  overflow: hidden;
+  border: .5px solid var(--ln);
+  margin-bottom: 36px;
+}
+.ubi-map iframe {
+  width: 100%; height: 100%; display: block;
+  filter: invert(.9) hue-rotate(200deg) saturate(.3) brightness(.8) contrast(1.06);
+}
+
+.ubi-info-grid {
+  display: grid; grid-template-columns: 1fr;
+  gap: 32px;
+}
+
+.ubi-data-list { list-style: none; margin-top: 24px; }
+.ubi-data-list li {
+  display: flex; gap: 16px; padding: 13px 0;
+  border-bottom: .5px solid var(--ln); font-size: .875rem;
+}
+.ubi-data-list li:last-child { border-bottom: none; }
+.uk {
+  font-size: 10px; font-weight: 700; text-transform: uppercase;
+  letter-spacing: .1em; color: var(--t3); width: 72px;
+  flex-shrink: 0; padding-top: 1px;
+}
+.uv { color: var(--t2); font-weight: 300; }
+
+.ubi-btns { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 24px; }
+.ubi-micro { font-size: .78rem; color: var(--t3); font-style: italic; margin-top: 10px; }
+
+/* ─────────────────────────────────────
+   CONTACTO
+───────────────────────────────────── */
+#contacto {}
+
+.ctc-wrap { max-width: 520px; margin: 0 auto; text-align: center; }
+.ctc-sub {
+  font-size: 1rem; color: var(--t2); font-weight: 300;
+  margin: 12px 0 36px; line-height: 1.7;
+}
+.ctc-main-btn { display: flex; justify-content: center; margin-bottom: 28px; }
+
+.ctc-links {
+  display: flex; justify-content: center;
+  align-items: center; gap: 18px;
+  flex-wrap: wrap; margin-bottom: 44px;
+}
+.ctc-link {
+  display: flex; align-items: center; gap: 7px;
+  color: var(--t2); text-decoration: none;
+  font-size: .85rem; font-weight: 300;
+  transition: color .16s;
+}
+.ctc-link:hover { color: var(--t1); }
+.ctc-link svg { width: 14px; height: 14px; opacity: .65; flex-shrink: 0; }
+.ctc-sep { color: var(--ln2); }
+
+/* Mini form */
+.form-card {
+  background: var(--s1); border: .5px solid var(--ln2);
+  border-radius: var(--r); padding: 28px 24px; text-align: left;
+}
+.form-title {
+  font-size: 11px; font-weight: 700; text-transform: uppercase;
+  letter-spacing: .1em; color: var(--t3); margin-bottom: 20px;
+}
+.fr { margin-bottom: 12px; }
+.fr label {
+  display: block; font-size: 11px; font-weight: 700;
+  text-transform: uppercase; letter-spacing: .08em;
+  color: var(--t3); margin-bottom: 6px;
+}
+.fr input, .fr select {
+  width: 100%; background: var(--s2); border: .5px solid var(--ln);
+  border-radius: 8px; padding: 11px 14px;
+  color: var(--t1); font-family: inherit; font-size: .875rem;
+  outline: none; transition: border-color .18s; -webkit-appearance: none;
+}
+.fr input:focus, .fr select:focus { border-color: var(--ind); }
+.fr input::placeholder { color: var(--t3); }
+.fr select option { background: var(--s2); }
+.form-submit { width: 100%; justify-content: center; margin-top: 4px; }
+
+/* ─────────────────────────────────────
+   FOOTER
+───────────────────────────────────── */
+footer {
+  border-top: .5px solid var(--ln);
+  padding: 24px 0 88px; /* 88px bottom por sticky bar mobile */
+}
+.ft {
+  display: flex; align-items: center;
+  justify-content: space-between; flex-wrap: wrap; gap: 12px;
+}
+.ft-logo { display: flex; align-items: center; gap: 8px; }
+.ft-name {
+  font-size: .875rem; font-weight: 800;
+  letter-spacing: -.02em; color: var(--t3);
+}
+.ft-name em { color: var(--ind); font-style: normal; }
+footer p { font-size: .72rem; color: var(--t3); }
+.ft-lnks { display: flex; gap: 14px; }
+.ft-lnks a { font-size: .72rem; color: var(--t3); text-decoration: none; transition: color .14s; }
+.ft-lnks a:hover { color: var(--t2); }
+
+/* ─────────────────────────────────────
+   STICKY BAR — mobile only
+───────────────────────────────────── */
+.sticky {
+  display: none;
+  position: fixed; bottom: 0; left: 0; right: 0; z-index: 180;
+  padding: 10px 16px 14px;
+  background: linear-gradient(to top, rgba(11,13,16,1) 55%, rgba(11,13,16,0));
+}
+.sticky a {
+  display: flex; align-items: center; justify-content: center; gap: 8px;
+  width: 100%; background: var(--ind); color: #fff;
+  font-family: inherit; font-size: .9rem; font-weight: 700;
+  height: 52px; border-radius: var(--pill);
+  text-decoration: none; transition: background .18s;
+}
+.sticky a:hover { background: var(--ind-h); }
+.sticky.hidden { opacity: 0; pointer-events: none; }
+
+/* ─────────────────────────────────────
+   WA FLOAT — desktop only
+───────────────────────────────────── */
+.wa-float {
+  position: fixed; bottom: 22px; right: 18px; z-index: 160;
+  width: 50px; height: 50px; border-radius: 50%;
+  background: #1DAA61;
+  display: flex; align-items: center; justify-content: center;
+  text-decoration: none; transition: transform .2s;
+}
+.wa-float:hover { transform: scale(1.08); }
+.wa-float svg { width: 26px; height: 26px; }
+
+/* ─────────────────────────────────────
+   ANIMATIONS
+───────────────────────────────────── */
+@keyframes fu {
+  from { opacity: 0; transform: translateY(16px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+.fu { animation: fu .6s ease both; }
+.d1 { animation-delay: .05s; } .d2 { animation-delay: .14s; }
+.d3 { animation-delay: .25s; } .d4 { animation-delay: .37s; }
+.d5 { animation-delay: .5s;  }
+
+/* ─────────────────────────────────────
+   RESPONSIVE
+───────────────────────────────────── */
+
+/* ≥640 — tablet */
+@media (min-width: 640px) {
+  .hor-layout { grid-template-columns: 1fr 1fr; }
+  .ubi-info-grid { grid-template-columns: 1fr 1fr; }
+  .ubi-map { height: 380px; }
+}
+
+/* ≥960 — desktop */
+@media (min-width: 960px) {
+  section { padding: 120px 0; }
+  .hero-body { grid-template-columns: 1fr 1fr; gap: 72px; }
+  .nav-links  { display: flex !important; }
+  .hbg        { display: none !important; }
+  .act-cta    { opacity: 0; }
+  .wa-float   { display: flex; }
+  .sticky     { display: none !important; }
+  .ubi-map    { height: 420px; }
+}
+
+/* ≤959 — mobile */
+@media (max-width: 959px) {
+  .nav-links  { display: none; }
+  .hbg        { display: flex; }
+  .nav-wa span { display: none; }
+  .nav-wa     { padding: 0 12px; width: 36px; justify-content: center; }
+  .act-cta    { opacity: 1; transform: none; }
+  .sticky     { display: block; }
+  .wa-float   { bottom: 80px; }
+}
+
+/* ─────────────────────────────────────
+   LOGO IMAGE — real brand mark
+   mix-blend-mode: screen hace que el 
+   fondo azul desaparezca en dark bg,
+   el texto blanco queda limpio
+───────────────────────────────────── */
+.logo-img {
+  height: 32px;
+  width: auto;
+  display: block;
+  border-radius: 6px;
+  mix-blend-mode: screen;
+  /* screen en dark bg: azul → invisible, blanco → blanco puro */
+}
+.logo-img-ft {
+  height: 22px;
+  width: auto;
+  display: block;
+  border-radius: 4px;
+  mix-blend-mode: screen;
+  opacity: 0.7;
+}
+/* Remove old logo-name since we no longer have SVG mark + text */
+.logo-name { display: none; }
+
+</style>
+</head>
+<body>
+
+<!-- WA Float (desktop) -->
+<a class="wa-float" href="https://wa.me/542262622414?text=Hola!%20Quiero%20empezar%20en%20%C3%8Dndigo.%20%C2%BFMe%20pas%C3%A1s%20horarios%20y%20planes%3F" target="_blank" rel="noopener" aria-label="WhatsApp">
+  <svg viewBox="0 0 24 24" fill="#fff"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 2C6.477 2 2 6.484 2 12.017c0 1.762.457 3.421 1.257 4.862L2 22l5.266-1.232A9.97 9.97 0 0 0 12 22c5.523 0 10-4.478 10-10.003C22 6.478 17.523 2 12 2z"/></svg>
+</a>
+
+<!-- Sticky bar mobile -->
+<div class="sticky" id="sticky">
+  <a href="https://wa.me/542262622414?text=Hola!%20Quiero%20empezar%20en%20%C3%8Dndigo.%20%C2%BFMe%20pas%C3%A1s%20horarios%20y%20planes%3F" target="_blank" rel="noopener">
+    <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 2C6.477 2 2 6.484 2 12.017c0 1.762.457 3.421 1.257 4.862L2 22l5.266-1.232A9.97 9.97 0 0 0 12 22c5.523 0 10-4.478 10-10.003C22 6.478 17.523 2 12 2z"/></svg>
+    Consultar por WhatsApp
+  </a>
+</div>
+
+<!-- ════════════════════ NAVBAR ════════════════════ -->
+<nav id="nav">
+  <div class="w">
+    <div class="nav-row">
+
+      <a href="#hero" class="logo" aria-label="Índigo Gimnasio">
+        <img src="data:image/jpeg;base64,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" alt="Índigo" class="logo-img">
+      </a>
+
+      <ul class="nav-links">
+        <li><a href="#actividades">Actividades</a></li>
+        <li><a href="#horarios">Horarios</a></li>
+        <li><a href="#ubicacion">Ubicación</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+      </ul>
+
+      <a href="https://wa.me/542262622414?text=Hola!%20Quiero%20empezar%20en%20%C3%8Dndigo." class="nav-wa" target="_blank" rel="noopener">
+        <svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 2C6.477 2 2 6.484 2 12.017c0 1.762.457 3.421 1.257 4.862L2 22l5.266-1.232A9.97 9.97 0 0 0 12 22c5.523 0 10-4.478 10-10.003C22 6.478 17.523 2 12 2z"/></svg>
+        <span>WhatsApp</span>
+      </a>
+
+      <button class="hbg" id="hbg" aria-label="Menú">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</nav>
+
+<div class="drw" id="drw">
+  <a href="#actividades" onclick="cd()">Actividades</a>
+  <a href="#horarios" onclick="cd()">Horarios</a>
+  <a href="#empezar" onclick="cd()">Cómo empezar</a>
+  <a href="#ubicacion" onclick="cd()">Ubicación</a>
+  <a href="#contacto" onclick="cd()">Contacto</a>
+  <div class="drw-footer">
+    <a href="https://wa.me/542262622414?text=Hola!%20Quiero%20empezar." class="btn btn-p" style="width:100%;justify-content:center;" target="_blank" rel="noopener">Consultar por WhatsApp</a>
+  </div>
+</div>
+
+<!-- ════════════════════ HERO ════════════════════ -->
+<section id="hero">
+  <div class="w">
+
+    <div class="hero-eyebrow fu d1">
+      <span class="dot"></span>
+      Necochea, Buenos Aires&nbsp;&nbsp;·&nbsp;&nbsp;Principal Alianza SportClub
+    </div>
+
+    <h1 class="fu d2">
+      <span class="h1-fill">Gimnasio</span>
+      <span class="h1-stroke">Índigo</span>
+    </h1>
+
+    <div class="hero-body">
+
+      <div class="hero-text fu d3">
+        <p>
+          <strong>Entrenamiento + clases, con acompañamiento real.</strong><br>
+          Desde los 4 años. Para todos los objetivos.<br>En Necochea, desde 2013.
+        </p>
+        <p class="hero-quote">
+          "Si sentís que hay días que todo es un esfuerzo —<br>
+          ese es exactamente el día que más vale venir."
+        </p>
+      </div>
+
+      <div class="fu d4">
+        <div class="hero-actions">
+          <a href="https://wa.me/542262622414?text=Hola!%20Quiero%20empezar%20en%20%C3%8Dndigo.%20%C2%BFMe%20pas%C3%A1s%20horarios%20y%20planes%3F" class="btn btn-p" target="_blank" rel="noopener">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 2C6.477 2 2 6.484 2 12.017c0 1.762.457 3.421 1.257 4.862L2 22l5.266-1.232A9.97 9.97 0 0 0 12 22c5.523 0 10-4.478 10-10.003C22 6.478 17.523 2 12 2z"/></svg>
+            Consultar por WhatsApp
+          </a>
+          <a href="#actividades" class="btn btn-o">Ver actividades</a>
+        </div>
+        <div class="hero-chips">
+          <span class="chip">Máquinas</span>
+          <span class="chip">Funcional</span>
+          <span class="chip">Boxeo</span>
+          <span class="chip">Danzas</span>
+          <span class="chip">Artística</span>
+          <span class="chip">Aéreas</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Stats strip — solo datos reales con sentido -->
+    <div class="hero-stats fu d5">
+      <div class="hs">
+        <div class="hs-val">2013</div>
+        <div class="hs-lbl">Fundado</div>
+      </div>
+      <div class="hs">
+        <div class="hs-val">6</div>
+        <div class="hs-lbl">Disciplinas</div>
+      </div>
+      <div class="hs">
+        <div class="hs-val">4 años</div>
+        <div class="hs-lbl">Edad mínima</div>
+      </div>
+      <div class="hs">
+        <div class="hs-val">Lun–Sáb</div>
+        <div class="hs-lbl">Apertura</div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ════════════════════ ACTIVIDADES ════════════════════ -->
+<section id="actividades">
+  <div class="w">
+    <div class="sec-intro">
+      <span class="eyebrow">Actividades</span>
+      <h2>¿Qué querés hacer?</h2>
+      <p>No importa de dónde arrancás. Hay algo para cada objetivo, cada edad y cada momento.</p>
+    </div>
+
+    <div class="act-list">
+
+      <div class="act-item">
+        <span class="act-num">01</span>
+        <div class="act-info">
+          <h3>Sala de máquinas</h3>
+          <p>Para ganar fuerza, definir o simplemente volverte a mover. Equipamiento completo.</p>
+        </div>
+        <a class="act-cta" href="https://wa.me/542262622414?text=Hola!%20Me%20interesa%20la%20Sala%20de%20m%C3%A1quinas.%20%C2%BFQu%C3%A9%20d%C3%ADas%2Fhorarios%20hay%20y%20c%C3%B3mo%20empiezo%3F" target="_blank" rel="noopener">Quiero info →</a>
+      </div>
+
+      <div class="act-item">
+        <span class="act-num">02</span>
+        <div class="act-info">
+          <h3>Entrenamiento funcional</h3>
+          <p>Alta intensidad en grupo. De los que te sacan del piloto automático.</p>
+        </div>
+        <a class="act-cta" href="https://wa.me/542262622414?text=Hola!%20Me%20interesa%20el%20Funcional.%20%C2%BFQu%C3%A9%20d%C3%ADas%2Fhorarios%20hay%20y%20c%C3%B3mo%20empiezo%3F" target="_blank" rel="noopener">Quiero info →</a>
+      </div>
+
+      <div class="act-item">
+        <span class="act-num">03</span>
+        <div class="act-info">
+          <h3>Boxeo recreativo / Kickboxing</h3>
+          <p>Para liberar, aprender y sentirte mejor. Sin competencia, sin presión.</p>
+        </div>
+        <a class="act-cta" href="https://wa.me/542262622414?text=Hola!%20Me%20interesa%20el%20Boxeo.%20%C2%BFQu%C3%A9%20d%C3%ADas%2Fhorarios%20hay%20y%20c%C3%B3mo%20empiezo%3F" target="_blank" rel="noopener">Quiero info →</a>
+      </div>
+
+      <div class="act-item">
+        <span class="act-num">04</span>
+        <div class="act-info">
+          <h3>Danzas</h3>
+          <p>Para niñas y adultas. Ritmo, expresión y el mejor ambiente del gym.</p>
+        </div>
+        <a class="act-cta" href="https://wa.me/542262622414?text=Hola!%20Me%20interesan%20las%20Danzas.%20%C2%BFQu%C3%A9%20d%C3%ADas%2Fhorarios%20hay%20y%20c%C3%B3mo%20empiezo%3F" target="_blank" rel="noopener">Quiero info →</a>
+      </div>
+
+      <div class="act-item">
+        <span class="act-num">05</span>
+        <div class="act-info">
+          <h3>Gimnasia artística</h3>
+          <p>Desde los 4 años. Coordinación, fuerza y base sólida desde cero.</p>
+        </div>
+        <a class="act-cta" href="https://wa.me/542262622414?text=Hola!%20Me%20interesa%20la%20Gimnasia%20art%C3%ADstica.%20%C2%BFQu%C3%A9%20d%C3%ADas%2Fhorarios%20hay%20y%20c%C3%B3mo%20empiezo%3F" target="_blank" rel="noopener">Quiero info →</a>
+      </div>
+
+      <div class="act-item">
+        <span class="act-num">06</span>
+        <div class="act-info">
+          <h3>Acrobacias aéreas</h3>
+          <p>Tela, aro, seda. Para quienes quieren algo completamente distinto.</p>
+        </div>
+        <a class="act-cta" href="https://wa.me/542262622414?text=Hola!%20Me%20interesan%20las%20Acrobacias%20a%C3%A9reas.%20%C2%BFQu%C3%A9%20d%C3%ADas%2Fhorarios%20hay%20y%20c%C3%B3mo%20empiezo%3F" target="_blank" rel="noopener">Quiero info →</a>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ════════════════════ HORARIOS ════════════════════ -->
+<section id="horarios">
+  <div class="w">
+    <div class="hor-layout">
+
+      <div>
+        <span class="eyebrow">Horarios</span>
+        <h2>Cuándo encontrarnos</h2>
+        <table class="hor-table">
+          <tr>
+            <td class="th-dia">Lunes a viernes</td>
+            <td class="th-hrs">
+              <span>Mañana&emsp;8:00 – 12:00 hs</span>
+              <span>Tarde&emsp;&ensp;16:00 – 20:00 hs</span>
+              <span>Noche&emsp;20:00 – 22:00 hs</span>
+            </td>
+            <td class="th-tag">Activo</td>
+          </tr>
+          <tr>
+            <td class="th-dia">Sábados</td>
+            <td class="th-hrs">
+              <span>Mañana&emsp;8:00 – 12:00 hs</span>
+            </td>
+            <td class="th-tag">Activo</td>
+          </tr>
+          <tr>
+            <td class="th-dia">Domingos</td>
+            <td class="th-hrs">
+              <span>Consultar disponibilidad</span>
+            </td>
+            <td class="th-tag off">Consultar</td>
+          </tr>
+        </table>
+        <div class="hor-note">
+          Los horarios de cada actividad pueden variar por temporada. Consultanos para confirmar la grilla actualizada.
+        </div>
+      </div>
+
+      <div class="hor-aside">
+        <span class="eyebrow" style="margin-bottom:4px;">Horario exacto por actividad</span>
+        <h3>¿Querés saber cuándo arranca tu clase?</h3>
+        <p>Cada disciplina tiene su grilla propia. Escribinos y en minutos te mandamos los horarios exactos.</p>
+        <a href="https://wa.me/542262622414?text=Hola!%20%C2%BFMe%20pas%C3%A1s%20los%20horarios%20actualizados%3F" class="btn btn-p" target="_blank" rel="noopener">Consultar horarios</a>
+        <a href="#actividades" class="btn btn-o btn-sm">Ver actividades</a>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ════════════════════ CÓMO EMPEZAR ════════════════════ -->
+<section id="empezar">
+  <div class="w">
+
+    <div class="sec-intro">
+      <span class="eyebrow">Cómo empezar</span>
+      <h2>Empezar es simple.</h2>
+      <p>Sin trámites, sin pena, sin tener que llegar en forma.</p>
+    </div>
+
+    <!-- Pasos apilados verticalmente -->
+    <div class="steps-stack">
+
+      <div class="step-item">
+        <span class="s-num">01</span>
+        <div class="s-body">
+          <h3>Escribinos por WhatsApp</h3>
+          <p>Contanos qué buscás, o simplemente decí que querés empezar. Nosotros tomamos de ahí.</p>
+          <small>Te respondemos rápido. De verdad.</small>
+        </div>
+      </div>
+
+      <div class="step-item">
+        <span class="s-num">02</span>
+        <div class="s-body">
+          <h3>Te orientamos según tu objetivo</h3>
+          <p>Como agentes de salud, te recomendamos lo que te sirve — no lo que llenamos. Sin compromiso todavía.</p>
+          <small>Personalizamos la recomendación.</small>
+        </div>
+      </div>
+
+      <div class="step-item">
+        <span class="s-num">03</span>
+        <div class="s-body">
+          <h3>Venís y arrancás</h3>
+          <p>Conocés el espacio, al profe y al grupo. Y empezás. Tan simple como eso.</p>
+          <small>Sin papeles, sin exámenes, sin presión.</small>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="empezar-footer">
+      <a href="https://wa.me/542262622414?text=Hola!%20Quiero%20empezar%20en%20%C3%8Dndigo.%20%C2%BFMe%20pas%C3%A1s%20horarios%20y%20planes%3F" class="btn btn-p" target="_blank" rel="noopener">
+        Hablá con nosotros
+      </a>
+      <span class="empezar-note">No hace falta estar en forma. Solo hace falta empezar.</span>
+    </div>
+
+  </div>
+</section>
+
+<!-- ════════════════════ UBICACIÓN ════════════════════ -->
+<section id="ubicacion">
+  <div class="w">
+
+    <div class="sec-intro">
+      <span class="eyebrow">Ubicación</span>
+      <h2>Encontranos</h2>
+    </div>
+
+    <!-- Mapa full-width primero -->
+    <div class="ubi-map">
+      <iframe
+        src="https://maps.google.com/maps?q=Calle+62+3346+Necochea+Buenos+Aires+Argentina&output=embed"
+        loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+        title="Ubicación Gimnasio Índigo" allowfullscreen>
+      </iframe>
+    </div>
+
+    <!-- Info + botones debajo del mapa -->
+    <div class="ubi-info-grid">
+      <div>
+        <ul class="ubi-data-list">
+          <li><span class="uk">Dirección</span><span class="uv">Calle 62 N° 3346, Necochea, Buenos Aires</span></li>
+          <li><span class="uk">WhatsApp</span><span class="uv">2262 622414</span></li>
+          <li><span class="uk">Apertura</span><span class="uv">Lunes a Sábado · 8:00 a 22:00 hs</span></li>
+          <li><span class="uk">Alianza</span><span class="uv">Principal Alianza SportClub</span></li>
+        </ul>
+      </div>
+      <div style="display:flex;flex-direction:column;justify-content:center;gap:10px;">
+        <a href="https://www.google.com/maps/dir/?api=1&destination=Calle+62+3346,+Necochea,+Buenos+Aires" class="btn btn-p" target="_blank" rel="noopener">Cómo llegar</a>
+        <a href="https://www.google.com/maps/search/Calle+62+3346+Necochea" class="btn btn-o" target="_blank" rel="noopener">Abrir en Maps</a>
+        <p class="ubi-micro">A un toque de llegar.</p>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ════════════════════ CONTACTO ════════════════════ -->
+<section id="contacto" style="background: var(--s1);">
+  <div class="w">
+    <div class="ctc-wrap">
+      <span class="eyebrow">Contacto</span>
+      <h2>¿Arrancamos?</h2>
+      <p class="ctc-sub">Una consulta no compromete a nada.<br>A la brevedad nos comunicamos con vos.</p>
+
+      <div class="ctc-main-btn">
+        <a href="https://wa.me/542262622414?text=Hola!%20Quiero%20empezar%20en%20%C3%8Dndigo.%20%C2%BFMe%20pas%C3%A1s%20horarios%20y%20planes%3F"
+           class="btn btn-p" style="font-size:1rem;padding:0 36px;height:52px;" target="_blank" rel="noopener">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 2C6.477 2 2 6.484 2 12.017c0 1.762.457 3.421 1.257 4.862L2 22l5.266-1.232A9.97 9.97 0 0 0 12 22c5.523 0 10-4.478 10-10.003C22 6.478 17.523 2 12 2z"/></svg>
+          Consultar por WhatsApp
+        </a>
+      </div>
+
+      <div class="ctc-links">
+        <a href="https://wa.me/542262622414" class="ctc-link" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 2C6.477 2 2 6.484 2 12.017c0 1.762.457 3.421 1.257 4.862L2 22l5.266-1.232A9.97 9.97 0 0 0 12 22c5.523 0 10-4.478 10-10.003C22 6.478 17.523 2 12 2z"/></svg>
+          2262 622414
+        </a>
+        <span class="ctc-sep">·</span>
+        <a href="https://instagram.com/gimnasio_indigo" class="ctc-link" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+          @gimnasio_indigo
+        </a>
+      </div>
+
+      <div class="form-card">
+        <p class="form-title">O dejanos tus datos y te contactamos nosotros</p>
+        <div class="fr">
+          <label for="fn">Tu nombre</label>
+          <input type="text" id="fn" placeholder="Ej: Valentina Torres" autocomplete="given-name">
+        </div>
+        <div class="fr">
+          <label for="fo">¿Qué buscás?</label>
+          <select id="fo">
+            <option value="" disabled selected>Elegí una opción</option>
+            <option>Bajar de peso / mejorar físico</option>
+            <option>Ganar músculo y fuerza</option>
+            <option>Liberar el estrés del día</option>
+            <option>Aprender algo nuevo</option>
+            <option>Actividad para mi hijo/a</option>
+            <option>Mantenerme activa/o</option>
+            <option>No sé, quiero que me orienten</option>
+          </select>
+        </div>
+        <div class="fr">
+          <label for="fw">Tu WhatsApp</label>
+          <input type="tel" id="fw" placeholder="Ej: 2262 123456" autocomplete="tel">
+        </div>
+        <button class="btn btn-p form-submit" onclick="fWA()">Enviar consulta →</button>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ════════════════════ FOOTER ════════════════════ -->
+<footer id="footer">
+  <div class="w">
+    <div class="ft">
+      <div class="ft-logo">
+        <img src="data:image/jpeg;base64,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" alt="Índigo" class="logo-img-ft">
+      </div>
+      <p>Calle 62 N° 3346, Necochea · © 2025 Gimnasio Índigo</p>
+      <div class="ft-lnks">
+        <a href="#actividades">Actividades</a>
+        <a href="#ubicacion">Ubicación</a>
+        <a href="https://wa.me/542262622414" target="_blank" rel="noopener">WhatsApp</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script>
+/* Hamburger */
+const hbg = document.getElementById('hbg');
+const drw = document.getElementById('drw');
+let open = false;
+hbg.addEventListener('click', () => { open = !open; drw.classList.toggle('on', open); });
+function cd() { open = false; drw.classList.remove('on'); }
+document.addEventListener('click', e => {
+  if (open && !drw.contains(e.target) && !hbg.contains(e.target)) cd();
+});
+
+/* Sticky bar — ocultarla cuando llegamos al #contacto */
+const sticky = document.getElementById('sticky');
+const footer = document.getElementById('footer');
+const ctcSec = document.getElementById('contacto');
+const io = new IntersectionObserver(entries => {
+  entries.forEach(e => sticky.classList.toggle('hidden', e.isIntersecting));
+}, { threshold: 0.05 });
+if (ctcSec) io.observe(ctcSec);
+
+/* Form → WhatsApp */
+function fWA() {
+  const n = document.getElementById('fn').value.trim();
+  const o = document.getElementById('fo').value;
+  const w = document.getElementById('fw').value.trim();
+  let t = 'Hola! ';
+  if (n) t += 'Me llamo ' + n + '. ';
+  if (o) t += 'Estoy buscando: ' + o + '. ';
+  if (w) t += 'Mi WhatsApp: ' + w + '. ';
+  t += '¿Me podés orientar?';
+  window.open('https://wa.me/542262622414?text=' + encodeURIComponent(t), '_blank');
+}
+
+/* Scroll reveal suave */
+const obs = new IntersectionObserver(entries => {
+  entries.forEach(e => {
+    if (e.isIntersecting) {
+      e.target.style.opacity = '1';
+      e.target.style.transform = 'translateY(0)';
+      obs.unobserve(e.target);
+    }
+  });
+}, { threshold: 0.08 });
+
+document.querySelectorAll('.act-item, .step-item').forEach((el, i) => {
+  el.style.opacity = '0';
+  el.style.transform = 'translateY(12px)';
+  el.style.transition =
+    `opacity .5s ease ${i * .06}s, transform .5s ease ${i * .06}s, background .15s`;
+  obs.observe(el);
+});
+</script>
+
+</body>
+</html>
